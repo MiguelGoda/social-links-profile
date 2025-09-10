@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --body-fonts: 'Open Sans', sans-serif;
+    --header-fonts: 'Poppins', sans-serif;
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey-700: hsl(0, 0%, 20%);
+    --Grey-800: hsl(0, 0%, 12%);
+    --Grey-900: hsl(0, 0%, 8%);
+}
+
+body {
+    color: white;
+    background-color: var(--Grey-900);
+    min-height: 100vh;
+    min-width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.article {
+    background-color: var(--Grey-800);
+    border-radius: 10px;
+    width: 450px;
+    height: 650px;
+    margin: auto;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.article .img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--Green);
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+p {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--White);
+    margin-bottom: 20px;
+    padding: 0 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+.phara {
+    padding-top: 10px;
+}
+
+.section {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.section ul li {
+    margin: 10px;
+    padding: 15px 100px;
+    border-radius: 10px;
+    background-color: var(--Grey-700);
+
+}
+
+.section ul li a {
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--White);
+
+}
+
+.section ul li:hover {
+    background-color: var(--Green);
+}
+
+.section ul li:hover a {
+    color: black;
+    transition: color 0.3s;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
